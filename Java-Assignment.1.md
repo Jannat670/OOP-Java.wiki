@@ -1,4 +1,4 @@
-### Q= What  is class in java?
+### Q1= What  is class in java?
 
 A class is nothing but a blueprint or a template for creating different objects which defines its properties and behaviors. Java class objects exhibit the properties and behaviors defined by its class. A class can contain fields and methods to describe the behavior of an object.
 
@@ -21,3 +21,9 @@ public class Cube
 	}
 
 }
+
+
+### Q2= Difference between local variable & class variable in java?
+
+
+
