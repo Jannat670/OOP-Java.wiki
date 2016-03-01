@@ -96,6 +96,11 @@ Java language has four access modifier to control access levels for classes, var
 
 **Private :** Private has scope only within the classes.
 
+
+http://www.studytonight.com/java/images/access-modifier.jpg
+
+
+
 **2) Non-access Modifier:**
 
 Non-access modifiers do not change the accessibility of variables and methods, but they do provide them special properties. Non-access modifiers are of 5 types,
