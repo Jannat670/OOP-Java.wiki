@@ -97,7 +97,11 @@ Java language has four access modifier to control access levels for classes, var
 **Private :** Private has scope only within the classes.
 
 
-http://www.studytonight.com/java/images/access-modifier.jpg
+
+
+![some thing is wrong](http://www.studytonight.com/java/images/access-modifier.jpg)
+
+
 
 
 
@@ -114,4 +118,61 @@ Non-access modifiers do not change the accessibility of variables and methods, b
 **iv)**Synchronized
 
 **v)**Volatile
+
+## Assignment Program Question:
+
+Public Class WhyJava()
+
+{
+
+Private int x;
+
+Private string y;
+
+Private boolean z;
+
+WhyJava(int m)
+
+{
+
+this.x = m;
+
+}
+
+WhyJava(string n)
+
+{
+
+this.y = n;
+
+}
+
+public void setZ(boolean f)
+
+{
+
+this.z = f;
+
+}
+
+Public boolean getZ()
+
+{
+
+return this.z;
+
+}
+
+public static void main (string arg[])
+
+{
+
+WhyJava i = new WhyJava ("java is intresting");
+
+WhyJava j = new WhyJava (10);
+
+}
+
+};
+
 
