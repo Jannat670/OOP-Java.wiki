@@ -56,5 +56,57 @@ A constructor can be declared using any of the access modifiers. It is mandatory
 
 ### Q No.4= What is getter and setter?
 
+Getter and Setter is an accessors. Accessors are methods that let you read and write the value of an instance variable of an object.
+Syntax of Getter adn Setter:
 
+Public int getA()
+{
+
+Return this.a;
+
+}
+
+Public void seta()
+
+{
+
+This.a=a;
+
+}
+
+
+### Q No.5= What is java access and non access modifier?
+
+Modifiers in Java
+Modifiers are keywords that are added to change meaning of a definition. In Java, modifiers are catagorized into two types,
+
+1-Access control modifier
+
+2-Non Access Modifier
+
+**1) Access control modifier:**
+
+Java language has four access modifier to control access levels for classes, variable methods and constructor.
+
+**Default :** Default has scope only inside the same package.
+
+**Public :** Public scope is visible everywhere.
+
+**Protected :** Protected has scope within the package and all sub classes.
+
+**Private :** Private has scope only within the classes.
+
+**2) Non-access Modifier:**
+
+Non-access modifiers do not change the accessibility of variables and methods, but they do provide them special properties. Non-access modifiers are of 5 types,
+
+**i)**Final
+
+**ii)**Static
+
+**iii)**Transient
+
+**iv)**Synchronized
+
+**v)**Volatile
 
