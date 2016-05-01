@@ -305,9 +305,7 @@ public class Queue
 
       qob.display();
 
-	    	    	
-
-      return 0;
+	    	    
 
 
    }
